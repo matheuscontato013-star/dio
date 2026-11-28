@@ -1,0 +1,23 @@
+o que eu fiz na planilha de acompanhamento de investimentos em fiis
+
+primeiro eu fiz um banner e depois fiz uma tabela para começar a responder as perguntas mais básicas para uma planilha de acompanhamento de investimento em fiis:
+
+quanti investir por mês?
+por quantos ano?
+taxa de rendimento mensal?
+patrimônio acumulado?
+dividendo mensais?
+
+adicionei a formula vf (Retorna o valor futuro de um investimento com base em pagamentos constantes e periódicos e uma taxa de juros constante) na célula c19.
+
+ utilizei a formula da seguinte forma: =vf(c18;(que e a taxa de rendimento mensal)c17*12;(que e o período em que vai ser aplicado a taxa e o investimento mensal)c16*-1) (o valor aplicado mensalmente. se multiplica pro -1 para inverter a os sinais do resultado). usei essa formula toda para saber quanto será o patrimônio total no final do período.
+
+para saber os dividendo mensais eu usei a seguinte configuração: na célula c20 coloquei =c19*c18, e assim vou obter a multiplicação do patrimônio acumulado vesses a taxa de rendimento mensal e assim tendo o numero de quanto de dividendo mensal recebera.
+
+Na aba de cenários eu usei a formula vf de novo para achar o valor futuro de cada cenário. a utilizaram foi a mesma de cima só mudando o período. e na aba de dividendos ao lado usei a mesma formula para achar os dividendo mensais.
+
+No conjunto configurações tem uma tabela normal com salario, rendimentos de carteira (que esta ligado a taxa de rendimento mensal na tabela de investimento mensal) e sugestão de investimento ( que tem a formula de =k16*10% que e uma sugestão para investir 10% do salario).
+
+na celula b31 eu ja comecei a fazer o quadro onde vai fical as etrategias por perfil de investidor, que na celula j31 se encontrar uma celular com os dados validados:Conservador,Agrssivo e moderado.na celula b32 coloquei Valor a ser investido por mes e na celula c32 a formula =c16 para puxar o valor de investimento mensal.em sequida eu preenchias celulas sequindo da celula b35 para baixo nao saindo da coluna B com os nomes dos fiis, na coluna I a partir da celula I35 fui colocando as porcentagens destinada a cada fii e em baixo da cekua onde se localiza o nome do perfil do investido os respectivos valores combase na alocaçao do aporte mensal para descobrir o valor do aporte mensal e preciso multiplicar a porcentagem pelo valor do aporte mensal.
+
+FIZ A TABELA DE APOIO PARA FICAR MAIS FACIL AS ALTERAÇOES NAS PORÇENTAGENS DE ALOCAÇAO DE CADA CAPITAL. LA EU COPIEI A TABELA INTERIA DE PERFIL E FISSO UMA CHAVE COMPOSTA PARA CADA FIIS.na tabela de apoio eu fisso um exemplo para facilitar o meu uso de como usar o porcv que foi essa a formula:=PROCV(F7;A3:C28;3;FALSO). depois eu fui arrumar isso na tabela de perfil com a formula:=PROCV($J$31&"-"&B35;Planilha2!$A:$C;3;FALSO). So nao entendi porque o perfil agrssivo nao funcionou.
